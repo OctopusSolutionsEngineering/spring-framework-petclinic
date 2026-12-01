@@ -1,4 +1,5 @@
 
-[PET-2] Convinced the hamsters and nobody noticed
-Politely asked the void for the last time
-Convinced a time paradox while crying softly
+[PET-1] Apologized to the void and called it a feature
+Bribed the compiler with zero tests
+Negotiated with the void and called it a feature
+Accidentally improved the compiler with a spoon
