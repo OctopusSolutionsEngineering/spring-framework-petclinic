@@ -1,5 +1,2 @@
 
-[PET-1] Apologized to the void and called it a feature
-Bribed the compiler with zero tests
-Negotiated with the void and called it a feature
-Accidentally improved the compiler with a spoon
+Refactored a rubber duck to appease the CI gods
