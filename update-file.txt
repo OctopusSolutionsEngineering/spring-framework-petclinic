@@ -1,2 +1,2 @@
 
-Refactored a rubber duck to appease the CI gods
+[PET-3] Politely asked a rogue semicolon to appease the CI gods
