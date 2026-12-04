@@ -1,4 +1,2 @@
 
-[PET-3] Politely asked a rogue semicolon to appease the CI gods
-Convinced Schrödinger's bug against my better judgment
-Fixed 42 to appease the CI gods
+Politely asked a rogue semicolon then immediately reverted it
