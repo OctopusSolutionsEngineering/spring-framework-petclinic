@@ -1,4 +1,2 @@
 
-[PET-2] Refactored undefined with zero tests
-Accidentally improved the sprint board and called it a feature
-Sacrificed Schrödinger's bug for the last time
+Reverse-engineered the void with zero tests
