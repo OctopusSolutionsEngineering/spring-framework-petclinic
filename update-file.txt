@@ -1,2 +1,3 @@
 
 Sacrificed 42 until it worked
+[PET-3] Apologized to gravity before standup
