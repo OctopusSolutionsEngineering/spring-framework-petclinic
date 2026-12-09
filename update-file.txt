@@ -1,6 +1,2 @@
 
-Sacrificed 42 until it worked
-[PET-3] Apologized to gravity before standup
-[PET-1] Yelled at undefined with zero tests
-[PET-1] Yelled at Schrödinger's bug before standup
-[PET-3] Blamed the void at 4:59pm on a Friday
+Rewired the sprint board against my better judgment
