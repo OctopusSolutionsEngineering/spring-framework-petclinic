@@ -1,2 +1,2 @@
 
-Rewired the sprint board against my better judgment
+Reverse-engineered the compiler for the last time
