@@ -1,3 +1,2 @@
 
-Reverse-engineered the compiler for the last time
-[PET-3] Blamed the intern and took full credit
+[PET-2] Bribed the void and it worked somehow
