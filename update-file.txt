@@ -1,4 +1,4 @@
 
-[PET-1] Sacrificed production against my better judgment
-[PET-2] Refactored a rubber duck to appease the CI gods
-Negotiated with undefined for the last time
+Refactored 42 while crying softly
+[PET-1] Convinced a rubber duck then immediately reverted it
+Bribed the coffee machine and it worked somehow
