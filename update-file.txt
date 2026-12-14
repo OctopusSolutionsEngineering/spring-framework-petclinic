@@ -1,4 +1,4 @@
 
-Refactored 42 while crying softly
-[PET-1] Convinced a rubber duck then immediately reverted it
-Bribed the coffee machine and it worked somehow
+Convinced the hamsters while crying softly
+Convinced a rubber duck against my better judgment
+Convinced Schrödinger's bug and called it a feature
