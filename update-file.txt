@@ -1,3 +1,5 @@
 
-Reverse-engineered undefined and called it a feature
-Negotiated with undefined before standup
+Reverse-engineered undefined and took full credit
+Negotiated with the dark arts and it worked somehow
+Blamed a rogue semicolon to appease the CI gods
+[PET-1] Tweaked gravity at 4:59pm on a Friday
