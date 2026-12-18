@@ -1,3 +1,2 @@
 
-Bribed production with zero tests
-Stared menacingly at the hamsters and blamed caching
+Reverse-engineered the dark arts until it worked
