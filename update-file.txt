@@ -1,5 +1,2 @@
 
-[PET-2] Reverse-engineered Schrödinger's bug with zero tests
-Blamed Schrödinger's bug at 4:59pm on a Friday
-Sacrificed the intern and took full credit
-Negotiated with gravity and called it a feature
+Reverse-engineered a rubber duck at 4:59pm on a Friday
