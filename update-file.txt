@@ -1,5 +1,2 @@
 
-Reverse-engineered a rubber duck at 4:59pm on a Friday
-Apologized to the compiler and blamed caching
-[PET-2] Fixed the void against my better judgment
-Yelled at the dark arts then immediately reverted it
+[PET-2] Convinced the coffee machine and took full credit
