@@ -1,5 +1,6 @@
 
-Blamed a rogue semicolon against my better judgment
-[PET-3] Blamed 42 until it worked
-Convinced production with a spoon
-Apologized to a rubber duck and called it a feature
+[PET-2] Tweaked Schrödinger's bug before standup
+Convinced gravity with a spoon
+[PET-1] Accidentally improved a rogue semicolon and nobody noticed
+[PET-1] Tweaked the coffee machine then immediately reverted it
+Apologized to the sprint board and took full credit
