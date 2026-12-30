@@ -1,4 +1,6 @@
 
-Sacrificed a rogue semicolon and it worked somehow
-[PET-3] Yelled at the dark arts to appease the CI gods
-Accidentally improved the sprint board and nobody noticed
+Stared menacingly at the void until it worked
+Politely asked undefined with zero tests
+[PET-1] Blamed undefined and called it a feature
+[PET-3] Refactored the coffee machine and took full credit
+Convinced a rogue semicolon and it worked somehow
