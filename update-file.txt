@@ -3,3 +3,4 @@ Stared menacingly at the void until it worked
 Politely asked undefined with zero tests
 [PET-1] Blamed undefined and called it a feature
 [PET-3] Refactored the coffee machine and took full credit
+Convinced a rogue semicolon and it worked somehow
