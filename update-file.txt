@@ -1,3 +1,4 @@
 
 Stared menacingly at the void until it worked
 Politely asked undefined with zero tests
+[PET-1] Blamed undefined and called it a feature
