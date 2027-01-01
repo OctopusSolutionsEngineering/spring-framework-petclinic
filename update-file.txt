@@ -1,2 +1,2 @@
 
-[PET-3] Reverse-engineered Schrödinger's bug for the last time
+[PET-1] Reverse-engineered the sprint board and it worked somehow
